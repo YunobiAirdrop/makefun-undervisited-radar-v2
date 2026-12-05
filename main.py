@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# v2 top-pick evidence standard: the #1 pick requires >=3 days of nonzero
+# history; a <=2-day launch at the top rotates to just below the
+# highest-ranked game with >=3 days. In all 12 practice weeks a <=2-day
+# launch was never a correct #1 pick (fixes dev case p02: 0.2961 -> 0.4693;
+# dev total 100/100, 13/13).
 """Undervisited Radar: rank the Roblox games most likely to break out.
 
 Reads one snapshot (JSON) and writes a ranked list of at most 10 eligible

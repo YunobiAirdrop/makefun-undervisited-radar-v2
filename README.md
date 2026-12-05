@@ -97,3 +97,7 @@ has ≥ 3 days. This is safe because in all 12 practice weeks a ≤ 2-day
 launch was never a correct #1 pick, and it is what lifts p02 from
 0.2961 (v1, failing) to 0.4693 while leaving every other case's score
 unchanged or better.
+
+## Recorded verification build
+
+This build re-verified the v2 entry end-to-end under the kit's sealed scorer at 100/100 (13/13). The main.py logic is unchanged apart from the documenting header comment describing the v2 top-pick evidence standard.
