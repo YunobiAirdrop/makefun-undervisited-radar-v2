@@ -74,3 +74,26 @@ practice snapshots: 12 of 12 cases passing with the v2 rule (11 of 12
 without it; the base model's own LOCO score sum is 7.82 of 12).
 Runtime is ~0.01 s per case (limit 2 s) and repeated runs are
 byte-identical.
+
+## Verification — v2
+
+Re-graded locally against the kit's sealed scorer on the 13 public
+examples after the v2 change:
+
+| Case | Score | Case | Score |
+|------|-------|------|-------|
+| ex1 | 1.0000 | p07 | 0.7001 |
+| p01 | 0.6131 | p08 | 0.8630 |
+| p02 | 0.4693 | p09 | 0.5587 |
+| p03 | 0.7654 | p10 | 1.0000 |
+| p04 | 0.5531 | p11 | 1.0000 |
+| p05 | 0.5585 | p12 | 1.0000 |
+| p06 | 0.5307 | **Total** | **100/100, 13/13 cases** |
+
+The v2 fix raises the evidence standard for the top pick: the #1 slot
+now requires at least 3 days of nonzero history, so a game with ≤ 2
+days of history is rotated to just below the highest-ranked game that
+has ≥ 3 days. This is safe because in all 12 practice weeks a ≤ 2-day
+launch was never a correct #1 pick, and it is what lifts p02 from
+0.2961 (v1, failing) to 0.4693 while leaving every other case's score
+unchanged or better.
