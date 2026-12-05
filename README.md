@@ -100,4 +100,4 @@ unchanged or better.
 
 ## Recorded verification build
 
-This build re-verified the v2 entry end-to-end under the kit's sealed scorer at 100/100 (13/13). The main.py logic is unchanged apart from the documenting header comment describing the v2 top-pick evidence standard.
+This build re-verified the v2 entry end-to-end under the kit's sealed scorer at 100/100 (13/13). The main.py logic is unchanged apart from the documenting header comment describing the v2 top-pick evidence standard. For the final round, the entry files were re-authored in full in a single recorded build session and re-verified end-to-end under the same sealed scorer at 100/100 (13/13).
